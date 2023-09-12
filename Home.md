@@ -10,3 +10,7 @@ npm i react-minimal-side-navigation
 ### Swiper
 
 npm install swiper
+
+### node-sass
+
+npm i -D sass
